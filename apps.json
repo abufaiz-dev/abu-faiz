@@ -1,0 +1,78 @@
+[
+  {
+    "name": "Urus Emas",
+    "icon": "UE",
+    "color": "#b68a23",
+    "ms": "Pengurusan emas dan pembiayaan Ar-Rahnu.",
+    "en": "Gold and Ar-Rahnu financing management.",
+    "type": "paid",
+    "trial": true,
+    "url": "https://urusemas.app",
+    "slug": "urus-emas",
+    "launch": "https://aplikasi.urusemas.app"
+  },
+  {
+    "name": "Poket Wallet",
+    "icon": "PW",
+    "color": "#2379d2",
+    "ms": "Pengurusan bajet dan kewangan peribadi.",
+    "en": "Personal finance and budget management.",
+    "type": "unknown",
+    "slug": "poket-wallet"
+  },
+  {
+    "name": "BalasNiaga",
+    "icon": "BN",
+    "color": "#168653",
+    "ms": "Automasi WhatsApp untuk perniagaan.",
+    "en": "WhatsApp automation for businesses.",
+    "type": "paid",
+    "trial": true,
+    "slug": "balasniaga"
+  },
+  {
+    "name": "Ni Yang Aku Fikir",
+    "icon": "n.",
+    "color": "#25252a",
+    "ms": "Undian dan perkongsian pendapat.",
+    "en": "Community polls and opinions.",
+    "type": "free",
+    "slug": "ni-yang-aku-fikir"
+  },
+  {
+    "name": "Urus Kedai Makan",
+    "icon": "UK",
+    "color": "#c74d40",
+    "ms": "Sistem pesanan makanan melalui QR.",
+    "en": "QR food ordering system.",
+    "type": "soon",
+    "slug": "urus-kedai-makan"
+  },
+  {
+    "name": "Scan Halal",
+    "icon": "SH",
+    "color": "#31804b",
+    "ms": "Semakan status halal produk.",
+    "en": "Product halal status checks.",
+    "type": "soon",
+    "slug": "scan-halal"
+  },
+  {
+    "name": "Sistem Appointment",
+    "icon": "SA",
+    "color": "#4278ad",
+    "ms": "Pengurusan tempahan janji temu.",
+    "en": "Appointment booking management.",
+    "type": "soon",
+    "slug": "sistem-appointment"
+  },
+  {
+    "name": "Rakam Idea",
+    "icon": "RI",
+    "color": "#7952b3",
+    "ms": "Tangkap idea melalui rakaman suara.",
+    "en": "Capture ideas through voice recordings.",
+    "type": "soon",
+    "slug": "rakam-idea"
+  }
+]

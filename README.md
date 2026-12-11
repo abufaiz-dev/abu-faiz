@@ -1,0 +1,1 @@
+Upload all extracted files and folders to the repository root. Cloudflare Pages: Framework preset None; build command empty; output directory . (root). App icons are placeholders. Edit apps.json to update existing apps; copy index.html into a new slug folder for new apps.
