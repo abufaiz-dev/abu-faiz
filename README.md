@@ -1,1 +1,1 @@
-Abu Faiz V1.3 — static Cloudflare Pages. Upload all files and folders to existing repository root. No build command; output directory . . AF logo replaces avatar. App data and existing links retained from V1.2.
+Abu Faiz V1.4. Cloudflare Pages: framework None, build command empty, output directory . (root). Upload all files and folders. App links and statuses retained from V1.3. Contact details pending.
