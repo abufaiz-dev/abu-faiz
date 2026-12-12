@@ -1,1 +1,1 @@
-Upload all extracted files and folders to the repository root. Cloudflare Pages: Framework preset None; build command empty; output directory . (root). App icons are placeholders. Edit apps.json to update existing apps; copy index.html into a new slug folder for new apps.
+Abu Faiz V1.2 — Upload all files and folders to existing GitHub repository root. Cloudflare Pages: no build command, output directory . . App icons are provisional; existing app links and status preserved.
