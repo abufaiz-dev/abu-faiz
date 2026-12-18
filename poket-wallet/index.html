@@ -1,7 +1,323 @@
-<!doctype html><html lang="ms"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="icon" href="/assets/af.svg" type="image/svg+xml"><title>Abu Faiz — Digital Studio</title><style>*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui;--bg:#fff;--fg:#171721;--mut:#666;--line:#e6e6eb;--accent:#6335cf}body.dark{--bg:#15151a;--fg:#eee;--mut:#aaa;--line:#333}main{max-width:900px;margin:auto;padding:28px 24px}header,nav,.app,.section{display:flex;align-items:center;gap:16px}header{justify-content:space-between;flex-wrap:wrap}nav{flex-wrap:wrap;gap:8px}button,a{font:inherit;color:inherit}button{cursor:pointer;border:1px solid var(--line);background:transparent;border-radius:20px;padding:5px 13px}button.selected{background:var(--accent);color:white;border-color:var(--accent)}a{text-decoration:none}a:hover{text-decoration:underline}.brand{font-weight:800;font-size:25px}.muted,small{color:var(--mut)}h1{font-size:clamp(38px,6vw,62px);line-height:1.08;letter-spacing:-2px;max-width:650px;margin:0 0 20px}section.hero{padding:80px 0 55px}.hero p{font-size:20px;max-width:620px;color:var(--mut)}.section{justify-content:space-between;flex-wrap:wrap}.app{padding:20px 0;border-bottom:1px solid var(--line)}.tile{width:62px;height:62px;flex:none;border-radius:16px;display:grid;place-items:center;color:white;font-size:29px;font-weight:700}.info{flex:1;min-width:0}.info strong{font-size:19px}.info p{margin:2px 0;color:var(--mut)}.status{font-size:12px;color:var(--mut)}footer{margin-top:65px;border-top:1px solid var(--line);padding:24px 0;color:var(--mut)}@media(max-width:520px){main{padding:20px}.hero{padding:50px 0!important}.app{gap:12px}.tile{width:48px;height:48px}.status{display:block}.info strong{font-size:17px}.info p{font-size:14px}}.detail-head{display:flex;align-items:center;gap:20px;margin:45px 0 24px}.detail-head h1{font-size:clamp(32px,5vw,50px);margin:0}.detail-copy{font-size:20px;color:var(--mut)}.cta{display:inline-block;background:var(--accent);color:white;padding:12px 20px;border-radius:12px;margin:12px 10px 12px 0}.back{display:inline-block;margin-top:36px;color:var(--mut)}[hidden]{display:none!important}.app:hover{background:var(--line);text-decoration:none}.app:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
-main{max-width:1050px;padding:32px 30px}.identity{display:flex;align-items:center;gap:12px}.avatar{width:58px;height:58px;border-radius:50%;object-fit:cover}.brand{line-height:1.2}.hero{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;gap:35px}.hero h1{font-size:clamp(36px,5vw,58px)}.hero p{font-size:18px}.hero-art{display:grid;grid-template-columns:repeat(3,66px);gap:17px;justify-content:center;align-content:center;min-height:260px;background:radial-gradient(ellipse,#a78bfa35,transparent 72%)}.hero-art img{width:66px;height:66px;box-shadow:0 8px 20px #35216b24;border-radius:17px;transform:rotate(-8deg)}.hero-art img:nth-child(even){transform:rotate(8deg) translateY(12px)}.app{padding:15px 12px;margin:4px -12px;border-radius:14px;transition:background .2s,color .2s;gap:17px}.app:hover{background:#f5f3fa;color:var(--accent)}body.dark .app:hover{background:#252330;color:#c5afff}.tile{overflow:hidden;background:none!important}.tile img{width:100%;height:100%;display:block}.status{display:inline-block;padding:2px 9px;border-radius:20px;background:#ede9fe;color:#6340aa;font-size:12px}.status.free{background:#e3f6e9;color:#17683b}.status.soon,.status.unknown{background:#eeeef2;color:#595966}body.dark .status{background:#392e53;color:#e0d3ff}body.dark .status.free{background:#193d2b;color:#a8ebbc}body.dark .status.soon,body.dark .status.unknown{background:#34343d;color:#ddd}.arrow{transition:transform .2s;color:var(--mut);padding-right:6px}.app:hover .arrow{transform:translateX(4px)}footer{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.detail-head .tile{width:82px;height:82px}@media(max-width:650px){main{padding:20px}.hero{grid-template-columns:1fr;gap:10px}.hero-art{min-height:155px;grid-template-columns:repeat(4,48px);gap:12px}.hero-art img{width:48px;height:48px}.app{margin:4px -6px;padding:12px 6px}.avatar{width:46px;height:46px}.brand{font-size:22px}}
+<!doctype html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Abu Faiz — Digital Studio</title>
+<meta name="description" content="Abu Faiz, pembangun aplikasi bebas dari Malaysia. Aplikasi ringkas dan praktikal untuk urusan emas, kewangan, perniagaan dan kegunaan harian.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://abu-faiz.pages.dev/">
+<meta property="og:title" content="Abu Faiz — Digital Studio">
+<meta property="og:description" content="Aplikasi ringkas dan praktikal untuk kegunaan harian.">
+<meta property="og:image" content="https://abu-faiz.pages.dev/assets/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0e2c">
+<link rel="icon" href="/assets/af.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+:root{--navy:#0a0e2c;--navy2:#141a46;--ink:#14122b;--mut:#5d5b72;--line:#e4e2f0;--soft:#f4f3fb;--accent:#6d5cf6;--violet:#8b5cf6;--blue:#4f7cff;--wrap:1200px}
+html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.55 "Plus Jakarta Sans",system-ui,sans-serif;color:var(--ink);background:#f7f6fc}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+img{max-width:100%}
+.wrap{max-width:var(--wrap);margin:auto;padding:0 32px}
+a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-offset:3px}
+[hidden]{display:none!important}
 
-main{max-width:1200px}header{padding-bottom:20px}.identity small{font-size:13px}nav a{padding:6px 10px}.hero{position:relative;isolation:isolate;overflow:hidden;border-radius:30px;margin:12px 0 40px;padding:54px 36px!important;grid-template-columns:1.1fr 1fr;gap:12px;background:radial-gradient(ellipse at 85% 20%,#d9d0ff 0,transparent 60%),radial-gradient(ellipse at 10% 100%,#f2d5ff 0,transparent 65%),#f5f1ff}.hero:after{content:'';position:absolute;z-index:-1;width:130%;height:45%;bottom:-25%;left:-15%;border-radius:50%;background:#b49af233;transform:rotate(-7deg)}.hero h1{font-size:clamp(36px,4.8vw,62px);color:#211135}.hero p{color:#51465f}.hero-actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.hero-actions .cta{margin:0;background:linear-gradient(120deg,#7c18e9,#5809b8);border-radius:30px;font-weight:650}.outline{border:1px solid #7924cf;border-radius:30px;padding:11px 18px;color:#6516b5;font-weight:650}.hero-art{position:relative;display:block;width:100%;aspect-ratio:1.1;min-height:0;background:radial-gradient(ellipse,#c8a3ff88,transparent 70%)}.hero-art img{position:absolute;width:18%;height:auto;border-radius:22%;transform:rotate(-10deg);box-shadow:0 12px 22px #4c238b35}.hero-art img.af-center{width:38%;left:31%;top:29%;border-radius:50%;transform:none;box-shadow:0 0 0 7px #ffffff80,0 18px 40px #6521b95c}.hero-art img:nth-child(2){left:15%;top:5%}.hero-art img:nth-child(3){left:45%;top:0%}.hero-art img:nth-child(4){right:1%;top:22%}.hero-art img:nth-child(5){left:0;top:35%}.hero-art img:nth-child(6){left:8%;top:68%}.hero-art img:nth-child(7){left:40%;top:79%}.hero-art img:nth-child(8){right:2%;top:65%}.hero-art img:nth-child(9){right:8%;top:0%}.section h2{font-size:32px;letter-spacing:-1px}.app{padding:18px 14px;border-radius:16px}.app:hover{background:#f7f4fc}.footbrand{display:flex;align-items:center;gap:10px}.footbrand img{width:32px}.dark .hero{background:radial-gradient(ellipse at 85% 20%,#4b286e,transparent 65%),#231a36}.dark .hero h1{color:#f8f2ff}.dark .hero p{color:#d5c6e6}.dark .outline{color:#e0c4ff;border-color:#b78cf7}@media(max-width:700px){.hero{grid-template-columns:1fr;padding:30px 22px!important;border-radius:22px}.hero-art{max-width:360px;margin:auto}.hero h1{letter-spacing:-1.5px}.hero p{font-size:17px}.section h2{font-size:26px}header nav{gap:4px}nav a{padding:4px}.app{padding:12px 8px}}
+/* top + header */
+.top{position:relative;color:#fff;background:radial-gradient(ellipse at 78% 20%,#3b2fb055,transparent 55%),radial-gradient(ellipse at 10% 90%,#2a1f7a55,transparent 60%),linear-gradient(160deg,#070a24,#0e1240 55%,#1a1458);overflow:hidden}
+header.wrap{position:relative;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:22px;padding-bottom:18px}
+.logo{display:flex;align-items:center;gap:12px}
+.logo img{width:54px}
+.logo b{display:block;font-size:23px;font-weight:800;letter-spacing:-.5px;line-height:1.05}
+.logo small{display:block;font-size:13.5px;opacity:.85;letter-spacing:.3px}
+.menu{display:flex;gap:40px;font-weight:500}
+.menu a{opacity:.9}.menu a:hover{opacity:1;color:#c9bcff}
+.hright{display:flex;align-items:center;gap:10px}
+.pill{border:1px solid #ffffff55;border-radius:12px;padding:8px 18px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px;background:transparent;color:#fff}
+.pill:hover{background:#ffffff14}
+#lang{padding:8px 12px}
 
-main{max-width:none;padding:0}header{max-width:1600px;margin:auto;padding:12px 4.5%;min-height:112px;background:var(--bg);gap:20px}.avatar{width:90px;height:90px;filter:drop-shadow(0 8px 12px #7020bd44)}.brand{font-size:40px;letter-spacing:-1.5px}.identity small{font-size:19px}nav{gap:14px}header nav a{font-size:19px;padding:10px 12px;border-radius:25px}header nav a:first-child{color:#7020cf;background:#a66cff20;font-weight:700}#lang,#theme{font-weight:700;background:#a66cff12;padding:8px 20px}#theme{background:#35415b;color:white}.hero{margin:0;border-radius:0;min-height:540px;padding:35px 5.5%!important;grid-template-columns: .95fr 1.05fr;gap:20px;background:radial-gradient(ellipse at 72% 48%,#ffe0f0,transparent 38%),radial-gradient(ellipse at 52% 0%,#b8d5ff,transparent 65%),linear-gradient(125deg,#f7f2ff,#d9c7ff 80%,#f0d5ff)}.hero:before,.hero:after{content:'';position:absolute;z-index:-1;width:110%;height:60%;left:-10%;bottom:-32%;border-radius:45%;background:#e9b8f866;transform:rotate(-10deg)}.hero:before{left:42%;bottom:-20%;background:#b9b5fa66;transform:rotate(-20deg)}.hero h1{font-size:clamp(42px,5vw,78px);max-width:760px;letter-spacing:-2.8px;color:#1b1028;margin-bottom:18px}.hero h1 span{color:#650db2}.hero p{font-size:clamp(20px,2.3vw,35px);line-height:1.25;max-width:650px;margin:0 0 38px}.hero-actions .cta,.hero-actions .outline{font-size:clamp(14px,1.4vw,22px);padding:14px 25px}.hero-art{aspect-ratio:1.35;max-width:780px;margin:auto;background:radial-gradient(ellipse,#fff0cda0,transparent 65%)}.hero-art:before,.hero-art:after{content:'';position:absolute;left:20%;width:65%;height:16%;bottom:3%;border-radius:50%;background:linear-gradient(110deg,#cf8bf5,#6059ef);box-shadow:0 10px 0 #7955d9,0 20px 30px #7c3cc94a;border:3px solid #f6e5ff}.hero-art:after{left:30%;width:45%;bottom:12%;height:12%;background:linear-gradient(110deg,#f6b5ff,#7094ff);box-shadow:0 10px 0 #7451d8}.hero-art img{z-index:2;width:16%;border:2px solid #ffffffa0;box-shadow:0 12px 22px #4c238b35;transform:rotate(10deg)}.hero-art img.af-center{width:43%;left:29%;top:16%;z-index:3;border:7px solid #f1caff;box-shadow:0 0 35px #fff0d9,0 15px 40px #6521b95c}.hero-art img:nth-child(2){left:15%;top:0%}.hero-art img:nth-child(3){left:4%;top:22%}.hero-art img:nth-child(4){left:0;top:45%}.hero-art img:nth-child(5){left:9%;top:66%}.hero-art img:nth-child(6){left:auto;right:12%;top:0%;transform:rotate(-12deg)}.hero-art img:nth-child(7){left:auto;right:2%;top:23%;transform:rotate(-8deg)}.hero-art img:nth-child(8){right:0;top:46%}.hero-art img:nth-child(9){right:9%;top:67%}.hero-art img:nth-child(odd):not(.af-center){transform:rotate(-10deg)}#apps{padding:24px 4.5% 45px;background:linear-gradient(180deg,#a89bca18,transparent)}.section{display:block;text-align:center}.section h2{font-size:clamp(30px,3.2vw,50px);margin:0;letter-spacing:-1.5px}.section p{margin:4px 0 22px;font-size:20px;color:var(--mut)}#filters{justify-content:center;margin:0 0 20px}#list{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:12px}.app{display:flex;flex-direction:column;text-align:center;justify-content:flex-start;gap:10px;padding:18px 8px;margin:0;border:1px solid var(--line);background:var(--bg);border-radius:24px;box-shadow:0 8px 20px #36255b0b;min-height:190px}.app:hover{transform:translateY(-3px);box-shadow:0 10px 25px #6535b922}.app .tile{width:70px;height:70px;filter:drop-shadow(0 5px 5px #28155a22)}.info{display:flex;flex-direction:column;align-items:center;justify-content:space-between;gap:9px;width:100%}.info strong{font-size:clamp(13px,1.25vw,20px);line-height:1.15}.info p,.app .arrow{display:none}.status{font-size:11px;line-height:1.3;padding:5px 9px}.status.free{background:#dcfce7;color:#166534}#about,#contact,#detail,footer{max-width:1100px;margin:50px auto;padding:0 24px}footer{padding-top:24px}.dark #apps{background:#191522}.dark .app{background:#211c2b}.dark .hero{background:radial-gradient(ellipse at 70% 45%,#5d327e,transparent 65%),#241a39}.dark .hero h1 span{color:#cda5ff}.dark .hero:before,.dark .hero:after{opacity:.2}@media(max-width:1100px){#list{grid-template-columns:repeat(4,1fr)}header nav{gap:4px}.brand{font-size:30px}.identity small{font-size:14px}.avatar{width:65px;height:65px}.hero{min-height:440px}}@media(max-width:700px){header{padding:15px 5%;min-height:0}header nav{width:100%;justify-content:center}header nav a{font-size:13px;padding:6px}#lang,#theme{padding:5px 10px}.hero{grid-template-columns:1fr;padding:30px 5%!important;gap:5px}.hero h1{font-size:44px;letter-spacing:-1.8px}.hero p{margin-bottom:22px}.hero-art{max-width:420px}.hero-actions .cta,.hero-actions .outline{padding:10px 15px}.section p{font-size:15px}#list{grid-template-columns:repeat(2,1fr)}.app{min-height:155px}.info strong{font-size:16px}.app .tile{width:58px;height:58px}}
-</style><main><header><div class="identity"><img class="avatar" src="/assets/af.svg" alt="AF"><div><div class="brand">Abu Faiz<span style="color:var(--accent)">.</span></div><small>Independent Digital Product Creator</small></div></div><nav><a href="/" data-t="home"></a><a href="/#apps" data-t="apps"></a><a href="/#about" data-t="about"></a><a href="/#contact" data-t="contact"></a><button id="lang">EN</button><button id="theme" aria-label="Light / dark mode">◐</button></nav></header><div id="home"><section class="hero"><div><h1><span style="color:inherit" data-t="hero1"></span><br><span data-t="hero2"></span></h1><p data-t="intro"></p><div class="hero-actions"><a class="cta" href="#apps" data-t="explore"></a><a class="outline" href="#about" data-t="about"></a></div></div><div class="hero-art" aria-hidden="true"><img class="af-center" src="/assets/af.svg" alt=""><img src="/assets/urus-emas.svg" alt=""><img src="/assets/poket-wallet.svg" alt=""><img src="/assets/balasniaga.svg" alt=""><img src="/assets/ni-yang-aku-fikir.svg" alt=""><img src="/assets/urus-kedai-makan.svg" alt=""><img src="/assets/scan-halal.svg" alt=""><img src="/assets/sistem-appointment.svg" alt=""><img src="/assets/rakam-idea.svg" alt=""></div></section><section id="apps"><div class="section"><h2 data-t="apps"></h2><p data-t="collection"></p><nav id="filters"></nav></div><div id="list"></div></section><section id="about" style="margin-top:60px"><h2 data-t="about"></h2><p data-t="bio"></p></section><section id="contact"><h2 data-t="contact"></h2><p data-t="contactNote"></p></section></div><section id="detail" hidden></section><footer><span class="footbrand"><img src="/assets/af.svg" alt=""> © 2026 Abu Faiz · Digital Studio</span><a href="/#about" data-t="about"></a></footer></main><script>let lang=localStorage.getItem('lang')||'ms',filter='all',apps=[];const t={ms:{home:'Utama',contact:'Hubungi',contactNote:'Maklumat hubungan akan dikemas kini.',collection:'Koleksi aplikasi kegunaan harian yang mudah, pantas dan praktikal.',hero1:'Aplikasi praktikal untuk',hero2:'kehidupan seharian.',explore:'Terokai aplikasi',apps:'Aplikasi kami',about:'Tentang saya',hero:'Aplikasi praktikal untuk kehidupan seharian.',intro:'Aplikasi praktikal untuk kehidupan seharian.',bio:'Abu Faiz membangunkan produk digital yang memudahkan urusan seharian.',all:'Semua',free:'Percuma',paid:'Berbayar',soon:'Akan datang',unknown:'Belum disahkan',trial:'Percubaan percuma'},en:{home:'Home',contact:'Contact',contactNote:'Contact details will be updated.',collection:'A collection of simple, fast and practical everyday apps.',hero1:'Practical apps for',hero2:'everyday life.',explore:'Explore apps',apps:'Our Applications',about:'About me',hero:'Practical apps for everyday life.',intro:'Simple, useful digital tools for everyday life.',bio:'Abu Faiz builds digital products that simplify everyday life.',all:'All',free:'Free',paid:'Paid',soon:'Coming soon',unknown:'To be confirmed',trial:'Free trial'}};function appIcon(a){let i=document.createElement('img');i.src='/assets/'+a.slug+'.svg';i.alt='';return i}function showDetail(a){let bm=lang==='ms',d=document.querySelector('#detail');d.replaceChildren();function add(tag,txt,cls,parent=d){let e=document.createElement(tag);e.textContent=txt;if(cls)e.className=cls;parent.append(e);return e}let back=add('a',bm?'← Semua aplikasi':'← All apps','back');back.href='/#apps';let head=add('div','','detail-head');let tile=add('div',a.icon,'tile',head);tile.replaceChildren(appIcon(a));add('h1',a.name,'',head);add('p',a[lang],'detail-copy');add('p',t[lang][a.type]+(a.trial?' · '+t[lang].trial:''),'muted');if(a.launch){let l=add('a',bm?'Buka aplikasi ↗':'Open app ↗','cta');l.href=a.launch}if(a.url){let l=add('a',bm?'Laman rasmi ↗':'Official website ↗','cta');l.href=a.url}if(!a.launch&&!a.url)add('p',bm?'Pautan aplikasi belum tersedia.':'App link is not yet available.','muted');document.title=a.name+' — Abu Faiz'}function render(){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[lang][e.dataset.t]);document.querySelector('#lang').textContent=lang==='ms'?'BM / EN':'EN / BM';let current=apps.find(a=>a.slug===location.pathname.split('/').filter(Boolean)[0]);document.querySelector('#home').hidden=!!current;document.querySelector('#detail').hidden=!current;if(current)showDetail(current);let f=document.querySelector('#filters');f.replaceChildren();for(let k of ['all','free','paid','soon']){let b=document.createElement('button');b.textContent=t[lang][k];b.className=k===filter?'selected':'';b.onclick=()=>{filter=k;render()};f.append(b)}let l=document.querySelector('#list');l.replaceChildren();for(let a of apps.filter(a=>filter==='all'||a.type===filter)){let r=document.createElement('a');r.className='app';r.href='/'+a.slug+'/';let tile=document.createElement('div');tile.className='tile';tile.style.background=a.color;tile.append(appIcon(a));let info=document.createElement('div');info.className='info';let name=document.createElement('strong');name.textContent=a.name;let p=document.createElement('p');p.textContent=a[lang];let s=document.createElement('span');s.className='status '+a.type;s.textContent=t[lang][a.type]+(a.trial?' · '+t[lang].trial:'');info.append(name,p,s);r.append(tile,info);let arrow=document.createElement('span');arrow.className='arrow';arrow.textContent='›';r.append(arrow);l.append(r)}}document.querySelector('#lang').onclick=()=>{lang=lang==='ms'?'en':'ms';localStorage.setItem('lang',lang);render()};document.body.classList.toggle('dark',localStorage.getItem('theme')==='dark');document.querySelector('#theme').onclick=()=>{document.body.classList.toggle('dark');localStorage.setItem('theme',document.body.classList.contains('dark')?'dark':'light')};fetch('/apps.json').then(r=>r.json()).then(a=>{apps=a;render()}).catch(()=>{document.querySelector('#list').textContent='Unable to load apps.json'});render();</script></html>
+/* hero */
+.hero{position:relative;min-height:560px;padding-bottom:150px}
+.hero-photo{position:absolute;right:0;top:0;height:calc(100% - 0px);width:62%;background:url(/assets/hero.webp) 30% 0/cover no-repeat;-webkit-mask:linear-gradient(90deg,transparent 0,#000 30%) ,linear-gradient(0deg,transparent 0,#000 30%);-webkit-mask-composite:source-in;mask:linear-gradient(90deg,transparent 0,#000 30%),linear-gradient(0deg,transparent 0,#000 30%);mask-composite:intersect}
+.hero-text{position:relative;z-index:2;max-width:560px;padding-top:40px}
+.eyebrow{font-size:13px;letter-spacing:4px;font-weight:600;color:#a9b4ff;margin:0 0 14px;text-transform:uppercase}
+h1{font-size:clamp(40px,5vw,62px);line-height:1.04;letter-spacing:-2px;margin:0 0 20px;font-weight:800}
+h1 .grad{background:linear-gradient(90deg,#9d6bff,#6c8dff 55%,#5ec8ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero-text p{font-size:17px;color:#d6d8f2;max-width:460px;margin:0 0 30px}
+.btns{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:14px;padding:13px 22px;font-weight:600;font-size:15px;border:0}
+.btn-primary{background:linear-gradient(90deg,#5b6cff,#8a5cf6);color:#fff;box-shadow:0 10px 24px #5b4cf655}
+.btn-primary:hover{filter:brightness(1.08)}
+.btn-ghost{border:1.5px solid #ffffffaa;color:#fff;background:transparent}
+.btn-line{border:1.5px solid #2c2a45;color:var(--ink);background:#fff}
+.btn-line:hover{background:var(--soft)}
+
+/* featured */
+.featured{position:relative;z-index:3;margin-top:-130px}
+.fcard{position:relative;border-radius:26px;background:linear-gradient(110deg,#eef0ff 0%,#e7e4ff 45%,#c9c3ff 100%);box-shadow:0 24px 60px #1b1a5530;padding:30px 44px 34px;min-height:300px;color:var(--ink);overflow:visible}
+.fcard:after{content:'';position:absolute;inset:0;border-radius:26px;background:radial-gradient(ellipse at 20% 120%,#fff9,transparent 50%);pointer-events:none}
+.ftext{position:relative;z-index:2;max-width:470px}
+.chip{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.8px;color:#4b44b8;background:#d8d6ff;border-radius:20px;padding:6px 14px;text-transform:uppercase}
+.fhead{display:flex;align-items:center;gap:20px;margin:18px 0 22px}
+.fhead img{width:82px;border-radius:20px;box-shadow:0 10px 24px #2a3fa04a}
+.fhead h2{font-size:clamp(32px,3.4vw,44px);letter-spacing:-1.4px;margin:0;line-height:1}
+.fhead p{margin:6px 0 0;font-size:16.5px;color:#3a3851}
+.fnote{display:flex;gap:12px;align-items:center;margin-top:20px;font-size:14px;color:#3a3851}
+.fnote svg{flex:none}
+.phones{position:absolute;right:46px;bottom:0;width:470px;height:370px;z-index:2}
+.phone{position:absolute;bottom:0;width:225px;height:360px;border-radius:34px 34px 0 0;background:#c9cbe0;padding:7px 7px 0;box-shadow:0 -6px 30px #1a184a40}
+.phone .scr{height:100%;border-radius:28px 28px 0 0;background:linear-gradient(170deg,#1d1f3d,#121329);color:#fff;padding:12px 14px;overflow:hidden;font-size:11px}
+.p1{left:0;transform:rotate(4deg);transform-origin:bottom;z-index:2}
+.p2{right:0;height:300px;width:205px;transform:rotate(3deg);z-index:1}
+.sb{display:flex;justify-content:space-between;font-size:9.5px;font-weight:600;margin-bottom:12px}
+.notch{width:70px;height:18px;background:#000;border-radius:12px;margin:-4px auto 0}
+.ptitle{display:flex;align-items:center;gap:7px;font-weight:700;font-size:13px;margin-bottom:12px}
+.ptitle i{width:20px;height:20px;border-radius:6px;background:linear-gradient(135deg,#a879ff,#6a4bff);display:inline-block}
+.lbl{font-size:10px;opacity:.75;font-style:italic}
+.big{font-size:21px;font-weight:800;margin:1px 0 4px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:6px}
+.tiles div{background:#262947;border-radius:10px;padding:10px 4px 8px;text-align:center;font-size:9.5px}
+.tiles b{display:block;font-size:15px;margin-bottom:3px}
+.legend{margin-top:10px}
+.legend div{display:flex;justify-content:space-between;align-items:center;padding:3px 0;font-size:9.5px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:8px;height:8px;border-radius:3px;display:inline-block}
+
+/* sections */
+section.block{padding-top:56px}
+.shead h2{font-size:clamp(26px,2.6vw,32px);letter-spacing:-1px;margin:0}
+.shead p{margin:4px 0 22px;color:var(--mut);font-size:16px}
+.shead.row{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;flex-wrap:wrap}
+.grid4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.acard{display:flex;flex-direction:column;gap:6px;background:linear-gradient(160deg,#fff,#f1f0fb);border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:0 8px 22px #2a24600a;transition:transform .2s,box-shadow .2s}
+.acard:hover{transform:translateY(-3px);box-shadow:0 14px 30px #4b3cc420}
+.acard img{width:66px;border-radius:16px;margin-bottom:8px;box-shadow:0 6px 14px #1f1c4a25}
+.acard strong{font-size:20px;letter-spacing:-.4px}
+.acard p{margin:0;color:#45435a;font-size:14.5px;line-height:1.45;flex:1}
+.acard .foot{display:flex;justify-content:space-between;align-items:center;margin-top:12px;gap:8px}
+.go{width:42px;height:28px;border-radius:14px;border:1px solid var(--line);display:grid;place-items:center;background:#fff;flex:none}
+.acard:hover .go{background:var(--accent);color:#fff;border-color:var(--accent)}
+.status{font-size:11.5px;font-weight:600;padding:3px 10px;border-radius:20px;background:#ebe8ff;color:#4c3fb3}
+.status.free{background:#dcf5e6;color:#17683b}
+.status.soon{background:#ecebf2;color:#5d5b72}
+
+/* BOTA */
+.bota{margin-top:26px;position:relative;border-radius:26px;background:radial-gradient(ellipse at 80% 0,#4d3bb855,transparent 60%),linear-gradient(100deg,#151a4a,#0c0f2e 60%,#1b1550);color:#fff;display:grid;grid-template-columns:260px 1fr auto;align-items:center;gap:30px;padding:0 40px 0 30px;min-height:122px;overflow:visible}
+.robot{align-self:end;height:150px;margin-top:-34px}
+.bota h2{margin:0 0 4px;font-size:clamp(26px,2.6vw,32px);letter-spacing:-1px}
+.bota h2 span{color:#9b8cff}
+.bota p{margin:0;color:#d2d4f0;max-width:420px;font-size:15px}
+.bota .soon-tag{display:inline-block;margin-left:10px;vertical-align:middle;font-size:11px;letter-spacing:.5px;font-weight:700;background:#ffffff1f;border:1px solid #ffffff40;padding:3px 9px;border-radius:20px}
+.pill[disabled]{opacity:.65;cursor:not-allowed}
+
+/* coming soon */
+.inbuild{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;background:#ecebf6;border-radius:12px;padding:8px 14px;color:#34324b}
+.scard{display:flex;align-items:center;gap:16px;background:#eeedf6;border:1px solid #e3e1ee;border-radius:16px;padding:16px 20px}
+.scard img{width:48px;border-radius:12px;opacity:.8;filter:saturate(.75)}
+.scard strong{display:block;font-size:16px}
+.scard small{color:var(--mut);font-size:13px}
+.scard span{min-width:0}
+
+/* about */
+.about{display:grid;grid-template-columns:1.1fr repeat(3,1fr);gap:0;margin-top:8px}
+.about>div{padding:8px 30px}
+.about>div+div{border-left:1px solid #d9d7e6}
+.about>div:first-child{padding-left:0}
+.about h2{font-size:clamp(24px,2.4vw,28px);letter-spacing:-.8px;margin:0 0 6px}
+.about p{margin:0 0 16px;color:#3b3952;font-size:14.5px}
+.about h3{margin:10px 0 4px;font-size:16px}
+.about small{display:block;color:#4b495f;font-size:13.5px;line-height:1.45}
+.about svg{color:#2a2840}
+.smallbtn{display:inline-flex;align-items:center;gap:8px;border:1.5px solid #2c2a45;border-radius:20px;padding:6px 16px;font-size:14px;font-weight:600}
+
+/* contact */
+.cbox{background:#fff;border:1px solid var(--line);border-radius:24px;padding:32px;display:grid;grid-template-columns:.9fr 1.3fr;gap:36px}
+.cbox h2{margin:0 0 8px;font-size:clamp(26px,2.6vw,32px);letter-spacing:-1px}
+.cbox>div>p{color:var(--mut);margin:0}
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.cform label{display:flex;flex-direction:column;gap:6px;font-size:13.5px;font-weight:600}
+.cform .full{grid-column:1/-1}
+.cform input,.cform select,.cform textarea{font:inherit;font-weight:400;color:var(--ink);background:#faf9fe;border:1px solid var(--line);border-radius:12px;padding:11px 13px}
+.cform input:focus,.cform select:focus,.cform textarea:focus{outline:2px solid var(--violet);outline-offset:1px}
+.cform .btn{justify-self:start}
+.cform .btn:disabled{opacity:.6}
+.hp{position:absolute;left:-9999px}
+#cstatus{margin:0;min-height:1.4em;color:var(--mut)}
+
+/* detail */
+#detail{padding:50px 0 20px}
+.back{color:var(--mut);font-weight:600}
+.dhead{display:flex;align-items:center;gap:20px;margin:28px 0 16px}
+.dhead img{width:88px;border-radius:22px}
+.dhead h1{color:var(--ink);font-size:clamp(32px,4vw,48px);margin:0}
+.dcopy{font-size:19px;color:#3b3952;max-width:640px}
+#detail .btn{margin:6px 10px 6px 0}
+
+/* footer */
+footer{margin-top:70px;background:#0a0d29;color:#e6e7f7}
+.fbar{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.fbar .logo img{width:44px}.fbar .logo b{font-size:18px}.fbar .logo small{font-size:12px}
+.flinks{display:flex;gap:40px;font-size:14px;font-weight:500}
+.copy{font-size:13px;opacity:.6}
+
+/* responsive */
+@media(max-width:1080px){
+ .menu{gap:22px}
+ .phones{transform:scale(.85);transform-origin:bottom right;right:10px}
+ .grid4{grid-template-columns:repeat(2,1fr)}
+ .about{grid-template-columns:repeat(3,1fr)}
+ .about>div:first-child{grid-column:1/-1;padding:0 0 20px;border:0}
+ .about>div:nth-child(2){border-left:0;padding-left:0}
+ .bota{grid-template-columns:180px 1fr;padding-bottom:24px}
+ .bota .pill{grid-column:2;justify-self:start}
+}
+@media(max-width:760px){
+ .wrap{padding:0 20px}
+ .menu{display:none}
+ .logo img{width:42px}.logo b{font-size:19px}.logo small{font-size:12px}
+ .hright .pill:not(#lang){padding:8px 12px}
+ .hero{min-height:0;padding-bottom:100px}
+ .featured{margin-top:-60px}
+ .hright .pill span{display:none}
+ header.wrap{padding-top:16px}
+ .hero-photo{width:100%;opacity:.38}
+ .hero-text{padding-top:20px}
+ .fcard{padding:24px 22px 0;display:flex;flex-direction:column}
+ .phones{position:relative;right:auto;width:100%;max-width:340px;height:300px;margin:26px auto 0;transform:none}
+ .phone{width:170px;height:290px}.p2{width:155px;height:240px}
+ .phone .scr{font-size:9px;padding:10px}.big{font-size:16px}
+ .fhead img{width:64px}
+ .grid4{grid-template-columns:1fr 1fr;gap:10px}
+ .acard{padding:16px}.acard img{width:52px}.acard strong{font-size:17px}.acard p{font-size:13px}
+ .acard .foot{flex-direction:column;align-items:flex-start}
+ .bota{grid-template-columns:1fr;text-align:center;padding:0 22px 24px;gap:10px}
+ .robot{justify-self:center;height:120px;margin-top:-40px}
+ .bota p{margin:auto}.bota .pill{grid-column:auto;justify-self:center}
+ .about{grid-template-columns:1fr}
+ .about>div{border:0!important;padding:10px 0!important}
+ .cbox{grid-template-columns:1fr;padding:22px}
+ .cform{grid-template-columns:1fr}
+ .flinks{gap:18px}
+ .inbuild{margin:-8px 0 16px}
+}
+@media(max-width:420px){.grid4.soon{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="top">
+ <div class="hero-photo" id="hphoto" aria-hidden="true"></div>
+ <header class="wrap">
+  <a class="logo" href="/"><img src="/assets/af-mark.svg" alt="Logo Abu Faiz"><span><b>Abu Faiz</b><small>Digital Studio</small></span></a>
+  <nav class="menu"><a href="/#apps" data-t="navApps"></a><a href="/#about" data-t="navAbout"></a><a href="/#bota">BOTA</a></nav>
+  <div class="hright"><button id="lang" class="pill" aria-label="Tukar bahasa / Change language">EN</button><a class="pill" href="/#contact" data-contact hidden><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4z"/></svg><span data-t="navContact"></span></a></div>
+ </header>
+ <section class="hero" id="hero">
+  <div class="wrap"><div class="hero-text">
+   <p class="eyebrow" data-t="eyebrow"></p>
+   <h1><span data-t="h1a"></span> <span class="grad" data-t="h1b"></span></h1>
+   <p data-t="intro"></p>
+   <div class="btns"><a class="btn btn-primary" href="#apps"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><rect x="3" y="3" width="8" height="8" rx="2"/><rect x="13" y="3" width="8" height="8" rx="2"/><rect x="3" y="13" width="8" height="8" rx="2"/><rect x="13" y="13" width="8" height="8" rx="2"/></svg><span data-t="explore"></span> →</a></div>
+  </div></div>
+ </section>
+</div>
+
+<main id="home">
+ <div class="wrap featured" id="featured"></div>
+
+ <section class="block wrap" id="apps">
+  <div class="shead"><h2 data-t="appsTitle"></h2><p data-t="appsSub"></p></div>
+  <div class="grid4" id="list"></div>
+
+  <div class="bota" id="bota">
+   <svg class="robot" viewBox="0 0 200 170" aria-hidden="true"><defs><linearGradient id="rb" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#cfd3e6"/></linearGradient><linearGradient id="rf" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1b1f3a"/><stop offset="1" stop-color="#07081a"/></linearGradient></defs><path d="M52 170c0-30 20-48 48-48s48 18 48 48z" fill="url(#rb)"/><rect x="74" y="146" width="52" height="16" rx="5" fill="#e9ebf5"/><text x="100" y="158.5" font-size="11" font-weight="800" text-anchor="middle" fill="#1a1b2e" font-family="sans-serif">BOTA</text><rect x="22" y="58" width="22" height="44" rx="10" fill="url(#rb)"/><rect x="156" y="58" width="22" height="44" rx="10" fill="url(#rb)"/><rect x="34" y="20" width="132" height="110" rx="46" fill="url(#rb)"/><rect x="48" y="36" width="104" height="78" rx="34" fill="url(#rf)"/><path d="M68 80q12-16 24 0M108 80q12-16 24 0" stroke="#5fd3ff" stroke-width="7" fill="none" stroke-linecap="round"/><ellipse cx="80" cy="46" rx="18" ry="5" fill="#ffffff22"/></svg>
+   <div><h2><span data-t="meet"></span> <span>BOTA</span><em class="soon-tag" data-t="soon"></em></h2><p data-t="botaDesc"></p></div>
+   <button class="pill" disabled><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg><span data-t="botaBtn"></span></button>
+  </div>
+ </section>
+
+ <section class="block wrap" id="soon">
+  <div class="shead row"><div><h2 data-t="soonTitle"></h2><p data-t="soonSub"></p></div><span class="inbuild"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M5 15c-2 1-2 5-2 5s4 0 5-2M12 15l-3-3a20 20 0 0 1 11-9c0 4-2 8-8 12zM9 12H4l2-4 5-1M12 15v5l4-2 1-5"/></svg><span data-t="inBuild"></span></span></div>
+  <div class="grid4 soon" id="soonList"></div>
+ </section>
+
+ <section class="block wrap" id="about">
+  <div class="about">
+   <div><h2 data-t="aboutTitle"></h2><p data-t="bio"></p><a class="smallbtn" href="#contact" data-contact hidden><span data-t="talk"></span> →</a></div>
+   <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="m8 6-6 6 6 6M16 6l6 6-6 6M14 4l-4 16"/></svg><h3 data-t="p1"></h3><small data-t="p1d"></small></div>
+   <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="m12 3 9 5-9 5-9-5zM3 13l9 5 9-5M3 17.5l9 5 9-5"/></svg><h3 data-t="p2"></h3><small data-t="p2d"></small></div>
+   <div><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.5-4 3-6 6.5-6s6 2 6.5 6"/><circle cx="17" cy="9" r="2.6"/><path d="M16.5 14c3 0 4.6 2 5 5"/></svg><h3 data-t="p3"></h3><small data-t="p3d"></small></div>
+  </div>
+ </section>
+
+ <section class="block wrap" id="contact" data-contact hidden>
+  <div class="cbox">
+   <div><h2 data-t="contactTitle"></h2><p data-t="contactNote"></p></div>
+   <form id="cform" class="cform">
+    <label><span data-t="fName"></span><input name="name" required maxlength="80" autocomplete="name"></label>
+    <label><span data-t="fEmail"></span><input name="email" type="email" required maxlength="120" autocomplete="email"></label>
+    <label class="full"><span data-t="fApp"></span><select name="app" id="fapp"></select></label>
+    <label class="full"><span data-t="fMsg"></span><textarea name="message" required maxlength="2000" rows="5"></textarea></label>
+    <input name="website" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button class="btn btn-primary send" type="submit" data-t="fSend"></button>
+    <p id="cstatus" class="full" role="status"></p>
+   </form>
+  </div>
+ </section>
+</main>
+
+<section id="detail" class="wrap" hidden></section>
+
+<footer>
+ <div class="wrap fbar">
+  <a class="logo" href="/"><img src="/assets/af-mark.svg" alt="Logo Abu Faiz"><span><b>Abu Faiz</b><small>Digital Studio</small></span></a>
+  <nav class="flinks"><a href="/#apps" data-t="navApps"></a><a href="/#about" data-t="navAbout"></a><a href="/#bota">BOTA</a><a href="/#contact" data-t="navContact2" data-contact hidden></a></nav>
+  <span class="copy">© 2026 Abu Faiz · Digital Studio</span>
+ </div>
+</footer>
+
+<script>
+// Tukar CONTACT kepada true bila borang Telegram (/api/contact) sudah siap
+const CONTACT=false;
+let lang=localStorage.getItem('lang')||'ms',apps=[];
+if(CONTACT)document.querySelectorAll('[data-contact]').forEach(e=>e.hidden=false);
+const t={
+ms:{navApps:'Aplikasi',navAbout:'Tentang',navContact:'Hubungi Saya',navContact2:'Hubungi',eyebrow:'Studio Produk Digital',h1a:'Membina Penyelesaian Digital untuk',h1b:'Kehidupan Seharian',intro:'Studio produk digital oleh Abu Faiz, membina aplikasi yang praktikal, bermakna dan mudah digunakan untuk semua orang.',explore:'Terokai Aplikasi Saya',featured:'Aplikasi Pilihan',tryApp:'Cuba',more:'Ketahui Lebih Lanjut',noDl:'Tiada muat turun diperlukan. Akses terus melalui telefon, tablet atau komputer.',appsTitle:'Terokai Aplikasi Saya',appsSub:'Koleksi aplikasi digital yang dibina untuk menyelesaikan keperluan sebenar.',meet:'Kenali',botaDesc:'Pembantu AI yang direka untuk membantu urusan harian, menjawab soalan dan memberi panduan yang relevan.',botaBtn:'Chat dengan BOTA',soonTitle:'Akan Datang',soonSub:'Lebih banyak aplikasi sedang dalam pembangunan.',inBuild:'Dalam Pembangunan',aboutTitle:'Tentang Abu Faiz',bio:'Pencipta produk digital bebas dari Malaysia, yang gemar membina penyelesaian digital yang ringkas, praktikal dan bermakna.',talk:'Hubungi saya',p1:'Bina Aplikasi',p1d:'Membangunkan aplikasi dengan penyelesaian sebenar.',p2:'Selesaikan Masalah',p2d:'Menukar idea kepada produk digital yang bermanfaat.',p3:'Untuk Semua',p3d:'Direka untuk kegunaan harian, mudah dan relevan.',contactTitle:'Hubungi Saya',contactNote:'Ada soalan, cadangan atau minat dengan mana-mana aplikasi? Hantar mesej dan saya akan balas melalui emel.',fName:'Nama',fEmail:'Emel',fApp:'Berkaitan aplikasi',fMsg:'Mesej',fSend:'Hantar mesej',fGeneral:'Umum',fOk:'Terima kasih! Mesej anda telah dihantar.',fErr:'Maaf, mesej gagal dihantar. Sila cuba lagi.',fSending:'Menghantar…',free:'Percuma',paid:'Berbayar',soon:'Akan datang',beta:'Beta',trial:'Percubaan percuma',back:'← Semua aplikasi',open:'Buka aplikasi ↗',site:'Laman rasmi ↗',noLink:'Pautan aplikasi belum tersedia.'},
+en:{navApps:'Apps',navAbout:'About',navContact:'Get in Touch',navContact2:'Contact',eyebrow:'Digital Product Studio',h1a:'Building Digital Solutions for',h1b:'Everyday Life',intro:'A digital product studio by Abu Faiz, creating practical, meaningful and easy-to-use apps for everyday people.',explore:'Explore My Apps',featured:'Featured App',tryApp:'Try',more:'Learn More',noDl:'No download needed. Use it straight from your phone, tablet or computer.',appsTitle:'Explore My Apps',appsSub:'A collection of digital apps built to solve real-life needs.',meet:'Meet',botaDesc:'An AI assistant designed to help with daily tasks, answer questions and give relevant guidance.',botaBtn:'Chat with BOTA',soonTitle:'Coming Soon',soonSub:'More apps are currently in development.',inBuild:'In Development',aboutTitle:'About Abu Faiz',bio:'Independent digital product creator from Malaysia, with a passion for building simple, practical and meaningful digital solutions.',talk:'Get in touch',p1:'Build Apps',p1d:'Developing apps with real solutions.',p2:'Solve Problems',p2d:'Turning ideas into useful digital products.',p3:'For Everyday People',p3d:'Designed for daily use, simple and relevant.',contactTitle:'Get in Touch',contactNote:'Have a question, suggestion or interest in any of the apps? Send a message and I will reply by email.',fName:'Name',fEmail:'Email',fApp:'Related app',fMsg:'Message',fSend:'Send message',fGeneral:'General',fOk:'Thank you! Your message has been sent.',fErr:'Sorry, the message could not be sent. Please try again.',fSending:'Sending…',free:'Free',paid:'Paid',soon:'Coming soon',beta:'Beta',trial:'Free trial',back:'← All apps',open:'Open app ↗',site:'Official website ↗',noLink:'App link is not yet available.'}};
+const el=(tag,cls,txt)=>{let e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e};
+const icon=a=>{let i=el('img');i.src='/assets/'+a.slug+'.svg';i.alt='';return i};
+const statusText=a=>t[lang][a.type]+(a.beta?' · '+t[lang].beta:'')+(a.trial?' · '+t[lang].trial:'');
+const appLink=a=>a.launch||a.url||('/'+a.slug+'/');
+function phones(){return `<div class="phones" aria-hidden="true">
+<div class="phone p2"><div class="scr"><div class="sb"><span>9:41</span><span>●●● ▮</span></div><div class="ptitle" style="font-size:12px">‹ Laporan</div>
+<svg viewBox="0 0 120 120" width="118" style="display:block;margin:4px auto"><circle cx="60" cy="60" r="46" fill="none" stroke="#2a2d4d" stroke-width="13"/><circle cx="60" cy="60" r="46" fill="none" stroke="#a78bfa" stroke-width="13" stroke-dasharray="100 189" transform="rotate(-90 60 60)"/><circle cx="60" cy="60" r="46" fill="none" stroke="#fbbf24" stroke-width="13" stroke-dasharray="70 219" stroke-dashoffset="-100" transform="rotate(-90 60 60)"/><circle cx="60" cy="60" r="46" fill="none" stroke="#4ade80" stroke-width="13" stroke-dasharray="45 244" stroke-dashoffset="-170" transform="rotate(-90 60 60)"/><circle cx="60" cy="60" r="46" fill="none" stroke="#38bdf8" stroke-width="13" stroke-dasharray="74 215" stroke-dashoffset="-215" transform="rotate(-90 60 60)"/><text x="60" y="55" fill="#cfd0ea" font-size="8" text-anchor="middle">Perbelanjaan</text><text x="60" y="70" fill="#fff" font-size="12" font-weight="800" text-anchor="middle">RM1,250.00</text></svg>
+<div class="legend"><div><span><i style="background:#fbbf24"></i>Makanan</span>RM 420.00</div><div><span><i style="background:#a78bfa"></i>Rumah</span>RM 300.00</div><div><span><i style="background:#f87171"></i>Transportasi</span>RM 180.00</div></div></div></div>
+<div class="phone p1"><div class="scr"><div class="notch"></div><div class="sb" style="margin-top:-12px"><span>9:41</span><span>●●● ▮</span></div><div class="ptitle"><i></i>Poket Wallet</div><div class="lbl">Jumlah Bersih</div><div class="big">RM 4,320.00</div>
+<svg viewBox="0 0 200 60" width="100%" height="54"><defs><linearGradient id="lg" x1="0" x2="1"><stop stop-color="#7c3aed"/><stop offset="1" stop-color="#a78bfa"/></linearGradient><linearGradient id="lf" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#7c3aed55"/><stop offset="1" stop-color="#7c3aed00"/></linearGradient></defs><path d="M0 50C20 48 30 30 50 34s30 20 50 12 25-30 45-34 30 10 55-8V60H0z" fill="url(#lf)"/><path d="M0 50C20 48 30 30 50 34s30 20 50 12 25-30 45-34 30 10 55-8" fill="none" stroke="url(#lg)" stroke-width="3"/></svg>
+<div class="tiles"><div><b style="color:#4ade80">▣</b>Pendapatan</div><div><b style="color:#f472b6">▤</b>Perbelanjaan</div><div><b style="color:#fbbf24">◔</b>Bajet</div><div><b style="color:#a78bfa">▥</b>Laporan</div></div></div></div></div>`}
+function renderFeatured(){let a=apps.find(x=>x.featured),f=document.querySelector('#featured');f.replaceChildren();if(!a)return;
+ let c=el('div','fcard'),tx=el('div','ftext');tx.append(el('span','chip',t[lang].featured));
+ let h=el('div','fhead');h.append(icon(a));let hh=el('div');hh.append(el('h2','',a.name),el('p','',a['tag_'+lang]||a[lang]));h.append(hh);tx.append(h);
+ let b=el('div','btns'),tr=el('a','btn btn-primary');tr.href=appLink(a);tr.textContent='↗ '+t[lang].tryApp+' '+a.name+' →';let mo=el('a','btn btn-line',t[lang].more);mo.href='/'+a.slug+'/';b.append(tr,mo);tx.append(b);
+ let n=el('div','fnote');n.innerHTML='<svg width="38" height="24" viewBox="0 0 38 24" fill="none" stroke="#2c2a45" stroke-width="1.6"><rect x="1" y="2" width="24" height="16" rx="2"/><path d="M9 22h8M13 18v4"/><rect x="28" y="6" width="9" height="16" rx="2"/></svg>';n.append(el('span','',t[lang].noDl));tx.append(n);
+ c.append(tx);c.insertAdjacentHTML('beforeend',phones());f.append(c)}
+function renderLists(){let l=document.querySelector('#list'),s=document.querySelector('#soonList');l.replaceChildren();s.replaceChildren();
+ for(let a of apps){if(a.type==='soon'){let c=el('div','scard');c.append(icon(a));let sp=el('span');sp.append(el('strong','',a.name),el('small','',a[lang]));c.append(sp);s.append(c);continue}
+  let c=el('a','acard');c.href=appLink(a);if(a.launch||a.url){c.target='_blank';c.rel='noopener'}c.append(icon(a),el('strong','',a.name),el('p','',a[lang]));let ft=el('div','foot');ft.append(el('span','status '+a.type,statusText(a)),el('span','go','→'));c.append(ft);l.append(c)}
+ let fa=document.querySelector('#fapp'),fv=fa.value;fa.replaceChildren(new Option(t[lang].fGeneral,''),...apps.map(a=>new Option(a.name,a.name)));fa.value=fv}
+function renderDetail(a){let d=document.querySelector('#detail');d.replaceChildren();let bk=el('a','back',t[lang].back);bk.href='/#apps';d.append(bk);
+ let h=el('div','dhead');h.append(icon(a),el('h1','',a.name));d.append(h,el('p','dcopy',a['tag_'+lang]||a[lang]),el('p','',statusText(a)));
+ if(a.launch){let l=el('a','btn btn-primary',t[lang].open);l.href=a.launch;d.append(l)}if(a.url){let l=el('a','btn btn-line',t[lang].site);l.href=a.url;d.append(l)}if(!a.launch&&!a.url)d.append(el('p','',t[lang].noLink));document.title=a.name+' — Abu Faiz'}
+function render(){document.documentElement.lang=lang;document.querySelectorAll('[data-t]').forEach(e=>e.textContent=t[lang][e.dataset.t]);document.querySelector('#lang').textContent=lang==='ms'?'EN':'BM';
+ let cur=apps.find(a=>a.slug===location.pathname.split('/').filter(Boolean)[0]);document.querySelector('#home').hidden=!!cur;document.querySelector('#hero').hidden=!!cur;document.querySelector('#hphoto').hidden=!!cur;document.querySelector('#detail').hidden=!cur;if(cur)renderDetail(cur);renderFeatured();renderLists()}
+document.querySelector('#lang').onclick=()=>{lang=lang==='ms'?'en':'ms';localStorage.setItem('lang',lang);render()};
+document.querySelector('#cform').onsubmit=async e=>{e.preventDefault();let f=e.target,st=document.querySelector('#cstatus'),b=f.querySelector('.send');b.disabled=true;st.textContent=t[lang].fSending;try{let r=await fetch('/api/contact',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(Object.fromEntries(new FormData(f)))});if(!r.ok)throw 0;f.reset();st.textContent=t[lang].fOk}catch(_){st.textContent=t[lang].fErr}b.disabled=false};
+fetch('/apps.json').then(r=>r.json()).then(a=>{apps=a;render()}).catch(()=>{document.querySelector('#list').textContent='Unable to load apps.json'});render();
+</script>
+</body>
+</html>

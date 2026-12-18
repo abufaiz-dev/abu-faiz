@@ -17,8 +17,13 @@
     "color": "#2379d2",
     "ms": "Pengurusan bajet dan kewangan peribadi.",
     "en": "Personal finance and budget management.",
-    "type": "unknown",
-    "slug": "poket-wallet"
+    "type": "free",
+    "slug": "poket-wallet",
+    "beta": true,
+    "featured": true,
+    "tag_ms": "Urus kewangan peribadi dengan lebih mudah, teratur dan bijak.",
+    "tag_en": "Manage your personal finances more easily, orderly and wisely.",
+    "launch": "https://poketwallet.pages.dev/"
   },
   {
     "name": "BalasNiaga",
